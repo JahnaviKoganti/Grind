@@ -1,0 +1,74 @@
+/* Page setup */
+body {
+    margin: 0;
+    padding: 30px 50px;
+    background-color: #4e4c4c;
+    color: white;
+    font-family: Arial, sans-serif;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 80px;
+}
+
+/* Main title */
+.title {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Topic section */
+.topic {
+    margin-bottom: 40px;
+}
+
+/* Push LEFT column topics right */
+.topic:nth-of-type(odd) {
+    margin-left: 250px;
+}
+
+/* Push RIGHT column topics further right */
+.topic:nth-of-type(even) {
+    margin-left: 220px;
+}
+
+/* Topic heading */
+.topic h2 {
+    margin-bottom: 15px;
+}
+
+/* Remove bullets */
+.topic ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Question block */
+.topic li {
+    background-color: #ca9958;
+    margin: 12px 0;
+    padding: 12px 20px;
+    border-radius: 8px;
+    width: fit-content;
+    display: flex;             
+    align-items: center;       
+    gap: 10px;      
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease;
+}
+
+/* Hover effect */
+.topic li:hover {
+    background-color: #336699;
+    transform: scale(1.05);
+}
+
+/* Make full block clickable */
+.topic a {
+    color: white;
+    text-decoration: none;
+    display: inline;;
+}
